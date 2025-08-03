@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ace Hack 5.0</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0E002B;
+      --accent: #00FF57;
+      --accent2: #00FFE1;
+      --text-main: #FFFFFF;
+      --text-sub: #CCCCCC;
+      --footer-bg: #0A001F;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text-main);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 24px;
+      color: var(--accent2);
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 500;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--bg);
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      padding: 100px 60px;
+    }
+
+    .hero-text {
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: 64px;
+      font-family: 'Orbitron', sans-serif;
+      color: var(--accent);
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: var(--text-sub);
+      margin: 20px 0;
+    }
+
+    .hero-buttons button {
+      margin-right: 20px;
+    }
+
+    .hero-image img {
+      width: 500px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0); }
+    }
+
+    footer {
+      background-color: var(--footer-bg);
+      padding: 40px 60px;
+      text-align: center;
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">ACE HACK 5.0</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#tracks">Tracks</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#sponsors">Sponsors</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="btn-primary">Register Now</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Build Bold.<br>Break Barriers.</h1>
+      <p>🚀 36 Hour National Hackathon | Jaipur, India</p>
+      <p>📅 Dates: Coming Soon!</p>
+      <div class="hero-buttons">
+        <button class="btn-primary">Register Now</button>
+        <button style="border: 2px solid var(--accent); background: transparent; color: var(--accent); padding: 10px 20px; border-radius: 6px;">Join Discord</button>
+      </div>
+    </div>
+   <div class="hero-img">
+  <img src="images/hero-illustration.png" alt="Hackathon Hero" />
+</div>
+
+  </section>
+
+  <footer>
+    Made with ❤️ by Team Ace Hack &bull; acehack@example.com &bull; Jaipur, Rajasthan
+  </footer>
+</body>
+</html>
